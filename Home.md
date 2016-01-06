@@ -1,7 +1,7 @@
 Welcome to the ShareUmbrella wiki!
 
 ## DBの構成
-accountコレクション
+###accountコレクション
 | Key        | 型           |
 | ------------- |:-------------:|
 | userId| String |
@@ -9,7 +9,7 @@ accountコレクション
 | point | Integer      |
 | sessionId | String      |
 
-umbrellaコレクション
+###umbrellaコレクション
 | Key        | 型           |
 | ------------- |:-------------:|
 | umbId| Integer |
@@ -19,7 +19,7 @@ umbrellaコレクション
 | buildId | String      |
 | time | Date      |
 
-buildingコレクション
+###buildingコレクション
 | Key        | 型           |
 | ------------- |:-------------:|
 | buildId| String |
